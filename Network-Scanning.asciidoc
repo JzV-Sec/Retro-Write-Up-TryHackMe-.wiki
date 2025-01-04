@@ -11,6 +11,7 @@ Host is up (0.11s latency).
 Not shown: 998 filtered tcp ports (no-response)
 
 PORT     STATE SERVICE       VERSION
+
 80/tcp   open  http          Microsoft IIS httpd 10.0
 
 |_http-server-header: Microsoft-IIS/10.0
