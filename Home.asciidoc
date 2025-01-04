@@ -1,2 +1,4 @@
-Welcome to the Retro-Write-Up-TryHackMe- wiki!
-This Wiki will
+TryHackMe Room: Retro
+Difficulty: Hard
+Machine IP Address: 10.10.55.206
+Skills Covered: Network Scanning, Enumeration, Exploitation, Privilege Escalation
