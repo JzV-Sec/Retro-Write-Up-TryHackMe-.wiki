@@ -2,7 +2,9 @@ This is my first CTF Write-up on GitHub. I know it may not be the "ideal" write-
 
 TryHackMe Room: Retro https://tryhackme.com/r/room/retro
 
-Difficulty: Hard Machine IP Address: 10.10.55.206
+Difficulty: Hard 
+
+Machine IP Address: 10.10.55.206
 
 Skills Covered: Network Scanning, Enumeration, Exploitation, Privilege Escalation
 
